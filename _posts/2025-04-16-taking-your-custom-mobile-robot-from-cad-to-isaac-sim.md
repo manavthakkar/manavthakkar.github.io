@@ -1,6 +1,5 @@
 ---
 title: Taking Your Custom Mobile Robot from CAD to Isaac Sim
-tags: [Simulation, ROS2, URDF]
 style: border
 color: primary
 description: A practical guide to bringing your custom robot from CAD to simulation in NVIDIA Isaac Sim using a real-world example
@@ -8,7 +7,7 @@ description: A practical guide to bringing your custom robot from CAD to simulat
 
 **TL;DR:** *Bringing your custom robot into NVIDIA’s Isaac Sim for realistic simulations doesn't have to be painful. In this post, I’ll walk you step-by-step using MoMo, a modular research robot*
 
-<div style="border: 1px solid #ccc; padding: 1em; border-left: 5px solid #007acc; background: #f9f9f9;">
+<div style="border: 1px solid #ccc; padding: 1em; border-left: 5px solid #007acc; background: #f9f9f9; color: #212529;">
   <strong>Note:</strong> This guide assumes you have basic familiarity with Isaac Sim. If you’re new, please first complete the 
   <a href="https://docs.isaacsim.omniverse.nvidia.com/latest/introduction/quickstart_index.html" target="_blank">official Isaac Sim getting-started tutorials</a>. 
   NVIDIA also offers excellent 

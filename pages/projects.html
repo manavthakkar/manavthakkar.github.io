@@ -3,9 +3,30 @@ layout: default
 title: Projects
 permalink: /projects/
 weight: 1
-remote_projects: 
-  - git-for-wizards
-  - arduino-visitor-counter
 ---
 
-{% include projects/index.html %}
+{%- comment -%} Projects with "side: true" are listed below the cards instead of getting one. {%- endcomment -%}
+{% assign main_projects = site.projects | where_exp: "p", "p.side != true" %}
+{% assign side_projects = site.projects | where_exp: "p", "p.side == true" %}
+
+<div class="card-columns m-3 mt-5">
+  {% for project in main_projects %}
+    {%- assign project_id    = project.name | slugify -%}
+    {%- assign project_img   = project.image -%}
+    {%- assign project_name  = project.name -%}
+    {%- assign project_desc  = project.description -%}
+    {%- assign project_tools = project.tools -%}
+    {%- assign project_url   = project.url | relative_url -%}
+    {% include projects/project-card.html %}
+  {% endfor %}
+</div>
+
+<section class="m-3 mt-5">
+  <h2 class="h4">Side projects</h2>
+  <p class="text-muted">Small things I built out of curiosity.</p>
+  <ul>
+    {% for project in side_projects %}
+    <li class="mb-2"><a href="{{ project.url | relative_url }}">{{ project.name }}</a>: {{ project.description }}</li>
+    {% endfor %}
+  </ul>
+</section>

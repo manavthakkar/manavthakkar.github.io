@@ -1,6 +1,5 @@
 ---
 title: My Experience at ETH Zürich Robotics Summer School 2025
-tags: [Robotics, Learning, Summer School]
 style: border
 color: primary
 description: How one unforgettable week at the Robotics Summer School reshaped my understanding of robotics
@@ -86,5 +85,5 @@ Happy learning!
 
 
 - **Resources:**
-  - [Lecture slides and Tutorials](https://ethz-robotx.github.io/RoboticsSummerSchool/rss/)
+  - [Lecture slides and Tutorials](https://ethz-robotx.github.io/RoboticsSummerSchool/)
   - [Robotics Summer School Official Page](https://robotx.ethz.ch/education/summer-school.html)

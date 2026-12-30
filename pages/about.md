@@ -1,29 +1,25 @@
 ---
 layout: page
-title: About
-permalink: /about/
-weight: 3
+title: Manav Thakkar
+permalink: /
+redirect_from: /about/
 ---
 
 # **About Me**
 
 <br>
-Hi I am **{{ site.author.name }}** :wave: 
+<center><img src="{{ '/assets/photo.jpeg' | relative_url }}" alt="{{ site.author.name }}" class="rounded-circle" style="width: 300px; height: 300px; object-fit: cover;"></center>
 <br>
 
-<br>
-<center><img src="{{ site.url }}{{ site.baseurl }}/assets/photo.jpeg" width=420/></center>
-<br>
+I'm a Robotics Research Associate (WiMi) at the Institut für Technische Logistik, TU Hamburg.
 
-I am currently pursuing a Master of Science in Mechatronics at the Technische Universität Hamburg (TUHH). My passion lies in developing robotic systems that address real-world problems. My journey began with a foundation in mechanical engineering, where I discovered a fascination for computers and programming. This intersection of interests naturally led me to the field of robotics, where I can combine my skills in both areas.
+Robots can do a lot in demos, yet many tasks still depend on people. I'm interested in what makes these tasks hard to automate, and what it takes to get from a structured demo to a system that works reliably.
 
-Throughout my academic and professional journey, I have dedicated significant time to working with microcontrollers and programming. This experience has now expanded into developing software for intelligent systems. What started as a hobby has evolved into a deep-seated passion and career path.
+Lately I've been looking at how robots can learn, both from people and from their own experience.
 
-I am always on the lookout for opportunities where my skills can intersect with creating value for others. In my free time, I enjoy working on personal projects that have the potential to make a positive impact. This drive to innovate and help others through technology is what motivates me every day.
+My background is in mechanical engineering and mechatronics. Some of my earlier work is under [Projects]({{ '/projects/' | relative_url }}).
 
-
-
-
-
-
-
+<figure class="figure mt-4">
+  <img src="{{ '/assets/images/robots.jpg' | relative_url }}" alt="{{ site.author.name }} standing between a humanoid robot and a mobile robot with an arm, with a delivery robot and two small wheeled robots on either side" class="figure-img img-fluid rounded">
+  <figcaption class="figure-caption text-center">Some of the robots I work with. Photos: Julius Lohse</figcaption>
+</figure>
